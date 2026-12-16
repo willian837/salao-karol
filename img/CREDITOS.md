@@ -12,11 +12,3 @@ Elas **não são** do Salão Keroline Araújo e devem ser substituídas por foto
 | `cortes.jpg` | https://www.pexels.com/photo/38313949/ |
 | `loiros.jpg` | https://www.pexels.com/photo/3065171/ |
 | `coloracao.jpg` | https://www.pexels.com/photo/3993323/ |
-| `galeria-1.jpg` | https://www.pexels.com/photo/2520446/ |
-| `galeria-2.jpg` | https://www.pexels.com/photo/6102117/ |
-| `galeria-3.jpg` | https://www.pexels.com/photo/14296197/ |
-| `galeria-4.jpg` | https://www.pexels.com/photo/18775924/ |
-| `galeria-5.jpg` | https://www.pexels.com/photo/3065209/ |
-| `galeria-6.jpg` | https://www.pexels.com/photo/8882259/ |
-| `galeria-7.jpg` | https://www.pexels.com/photo/7440054/ |
-| `galeria-8.jpg` | https://www.pexels.com/photo/5617364/ |
