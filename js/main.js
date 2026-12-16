@@ -25,7 +25,7 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape' && links.clas
 window.matchMedia('(min-width: 961px)').addEventListener('change', e => { if (e.matches) setMenu(false); });
 
 // Animação de entrada (elementos irmãos entram em sequência)
-document.querySelectorAll('.gallery, .pillars').forEach(group => {
+document.querySelectorAll('.gallery, .pillars, .specs').forEach(group => {
   group.querySelectorAll(':scope > .reveal').forEach((el, i) => el.style.setProperty('--d', (i % 3) * 0.12 + 's'));
 });
 const reveals = document.querySelectorAll('.reveal');
