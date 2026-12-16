@@ -264,8 +264,16 @@ h2 { font-size: clamp(2.2rem, 7vw, 3.9rem); }
 .footer-info .ico { color: var(--gold); }
 .footer-info a { transition: color .3s; }
 .footer-info a:hover { color: var(--gold-hi); }
-.footer-map { grid-column: 1 / -1; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
-.footer-map iframe { display: block; filter: grayscale(.6) contrast(1.05); }
+.map-link {
+  grid-column: 1 / -1; display: flex; align-items: center; justify-content: center; gap: .9rem; padding: 1.3rem 1.5rem;
+  border: 1px solid var(--line-strong); border-radius: 14px; background: var(--cocoa);
+  font: 600 .72rem/1.4 var(--sans); text-transform: uppercase; letter-spacing: .15em; color: var(--ivory);
+  transition: border-color .3s, color .3s, box-shadow .3s;
+}
+.map-link .ico { color: var(--gold); }
+.map-link svg:last-child { width: 1.3rem; height: 1.3rem; stroke: currentColor; transition: transform .4s var(--ease); }
+.map-link:hover { border-color: var(--gold); color: var(--gold-hi); box-shadow: 0 8px 28px rgba(0, 0, 0, .35); }
+.map-link:hover svg:last-child { transform: translateX(6px); }
 .copy { grid-column: 1 / -1; padding-top: 2rem; border-top: 1px solid var(--line); font-size: .78rem; letter-spacing: .08em; }
 
 /* ---------- WhatsApp flutuante ---------- */
